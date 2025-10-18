@@ -1,0 +1,9 @@
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 1000
+        readTimeout: 1000
+        requestInterceptors:
+          #          - 仅对远程调用有效，对普通请求无作用
+          - com.example.springcloud.config.FeignInterceptor
